@@ -1,0 +1,20 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "Build TodoApp",
+      "type": "shell",
+      "command": "javac",
+      "args": [
+        "-d", "../bin",
+        "-cp", ".;../lib/mysql-connector-j-9.1.0.jar",
+        "todolist/*.java"
+      ],
+      "options": {
+        "cwd": "${workspaceFolder}/src"
+      },
+      "group": "build",
+      "problemMatcher": "$javac"
+    }
+  ]
+}

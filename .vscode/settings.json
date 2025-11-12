@@ -1,0 +1,4 @@
+"code-runner.executorMap": {
+    "java": "cd $dir/.. && javac -d bin -cp \".;lib/mysql-connector-j-9.1.0.jar\" src/todolist/*.java && java -cp \"bin;lib/mysql-connector-j-9.1.0.jar\" todolist.TodoApp"
+},
+"code-runner.runInTerminal": true

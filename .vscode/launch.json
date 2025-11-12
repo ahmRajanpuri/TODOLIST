@@ -1,0 +1,16 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "type": "java",
+      "name": "Run TodoApp",
+      "request": "launch",
+      "mainClass": "todolist.TodoApp",
+      "classPaths": [
+        "${workspaceFolder}/bin",
+        "${workspaceFolder}/lib/mysql-connector-j-9.1.0.jar"
+      ],
+      "preLaunchTask": "Build TodoApp"
+    }
+  ]
+}
