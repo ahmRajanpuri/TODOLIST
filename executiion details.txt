@@ -1,8 +1,0 @@
-compiling  the file --->
-make sure run this command in src folder 
-javac -d ../bin -cp ".;../lib/mysql-connector-j-9.1.0.jar" todolist/*.java
-
-
-Running the file  --->
-cd ..
-java -cp "bin;lib/mysql-connector-j-9.1.0.jar" todolist.TodoApp
